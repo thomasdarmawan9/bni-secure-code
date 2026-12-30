@@ -1,0 +1,12 @@
+target/
+var/
+.env
+.env.*
+*.log
+*.jks
+*.p12
+*.pem
+.idea/
+.vscode/
+.DS_Store
+/Slide *.png

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="id" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="utf-8"><title>Secure Coding Sesi 1</title></head>
+<body>
+<h1>Latihan keamanan aplikasi web</h1>
+<ul>
+    <li><a th:href="@{/contacts(name='Dina')}">Cari kontak dengan parameter SQL</a></li>
+    <li><a th:href="@{/notes(text='Catatan &lt;contoh&gt;')}">Lihat teks dengan output encoding</a></li>
+    <li><a th:href="@{/profile/note}">Buka catatan yang disimpan di sesi</a></li>
+    <li><a th:href="@{/admin}">Buka area administrator</a></li>
+</ul>
+<form method="post" th:action="@{/profile/note}">
+    <label for="note">Catatan sesi</label>
+    <input id="note" name="text" maxlength="200" required>
+    <button type="submit">Simpan</button>
+</form>
+<form method="post" th:action="@{/logout}">
+    <button type="submit">Keluar</button>
+</form>
+</body>
+</html>
